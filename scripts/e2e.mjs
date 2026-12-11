@@ -37,8 +37,13 @@ const browser = spawn(browserPath, [
   `--load-extension=${root}`,
   '--no-first-run',
   '--no-default-browser-check',
+  // CI runners (Ubuntu 24.04) block the user namespaces the sandbox needs.
+  ...(process.env.CI ? ['--no-sandbox'] : []),
   'about:blank'
 ]);
+let browserLog = '';
+browser.stderr.on('data', (chunk) => (browserLog += chunk));
+browser.on('error', (error) => (browserLog += `\nspawn error: ${error.message}`));
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -50,7 +55,7 @@ async function cdpJson(path, method = 'GET') {
       await sleep(200);
     }
   }
-  throw new Error('DevTools endpoint not reachable');
+  throw new Error(`DevTools endpoint not reachable. Browser output:\n${browserLog.slice(-2000)}`);
 }
 
 /** Minimal CDP session over the browser-level WebSocket. */
