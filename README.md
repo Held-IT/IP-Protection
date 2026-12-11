@@ -100,3 +100,7 @@ Know a grabber domain that isn't blocked yet? [Report it](https://github.com/Hel
 ## License
 
 [MIT](LICENSE)
+
+---
+
+<p align="center">Developed by <a href="https://heldit.nl">Held IT</a></p>
