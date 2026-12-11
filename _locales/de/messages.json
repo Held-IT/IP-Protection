@@ -1,0 +1,169 @@
+{
+  "extDescription": {
+    "message": "Stoppt IP-Grabber-Links wie Grabify und IPLogger, bevor sie laden. Open Source, kein Tracking, nichts verlässt deinen Browser."
+  },
+  "badgeOff": {
+    "message": "aus"
+  },
+  "serviceUnknown": {
+    "message": "Unbekannter IP-Logging-Dienst"
+  },
+  "errNoTab": {
+    "message": "Kein Tab verfügbar"
+  },
+  "errUnknown": {
+    "message": "unbekannter Fehler"
+  },
+  "statusLoading": {
+    "message": "Wird geladen…"
+  },
+  "statusHintLoading": {
+    "message": "Einstellungen werden geladen…"
+  },
+  "statusTitleActive": {
+    "message": "Schutz aktiv"
+  },
+  "statusTitleOff": {
+    "message": "Schutz aus"
+  },
+  "statusHintActive": {
+    "message": "Bekannte IP-Grabber werden blockiert."
+  },
+  "statusHintOff": {
+    "message": "Derzeit wird nichts blockiert."
+  },
+  "statusError": {
+    "message": "Fehler"
+  },
+  "statusErrorHint": {
+    "message": "Status konnte nicht geladen werden: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "toggleLabel": {
+    "message": "Schutz ein- oder ausschalten"
+  },
+  "statBlocked": {
+    "message": "Blockierte Anfragen"
+  },
+  "statWatched": {
+    "message": "Überwachte Domains"
+  },
+  "allowlistHeading": {
+    "message": "Erlaubte Domains"
+  },
+  "allowlistEmpty": {
+    "message": "Noch keine Ausnahmen. Du kannst eine Domain über die Warnseite erlauben."
+  },
+  "allowlistRemove": {
+    "message": "Entfernen"
+  },
+  "privacyNote": {
+    "message": "Alles bleibt auf diesem Gerät. Es werden keine Browserdaten erfasst."
+  },
+  "resetCounter": {
+    "message": "Zähler zurücksetzen"
+  },
+  "warningPageTitle": {
+    "message": "Blockiert – IP Protection"
+  },
+  "warningHeading": {
+    "message": "Dieser Link wurde blockiert"
+  },
+  "warningLead": {
+    "message": "Dieser Link gehört zu einem bekannten IP-Logging-Dienst. Solche Links erfassen unbemerkt deine IP-Adresse, deinen ungefähren Standort, Browser und Gerät und leiten dich danach auf eine harmlos wirkende Seite weiter."
+  },
+  "labelService": {
+    "message": "Dienst"
+  },
+  "labelDomain": {
+    "message": "Domain"
+  },
+  "labelUrl": {
+    "message": "Vollständiger Link"
+  },
+  "valueUnknown": {
+    "message": "unbekannt"
+  },
+  "btnBack": {
+    "message": "Zurück"
+  },
+  "btnProceed": {
+    "message": "Trotzdem öffnen"
+  },
+  "btnAllow": {
+    "message": "Domain erlauben"
+  },
+  "confirmProceed": {
+    "message": "Bist du sicher? Die Website sieht dann deine IP-Adresse."
+  },
+  "confirmProceedYes": {
+    "message": "Ja, Link öffnen"
+  },
+  "confirmAllow": {
+    "message": "$DOMAIN$ und alle Subdomains werden künftig nicht mehr blockiert.",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      }
+    }
+  },
+  "confirmAllowGeneric": {
+    "message": "Diese Domain wird künftig nicht mehr blockiert."
+  },
+  "confirmAllowYes": {
+    "message": "Ja, immer erlauben"
+  },
+  "cancel": {
+    "message": "Abbrechen"
+  },
+  "warningFooter": {
+    "message": "Alles wird lokal verarbeitet. Diese Seite meldet nichts an Dritte."
+  },
+  "actionFailed": {
+    "message": "Fehlgeschlagen: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "customHeading": {
+    "message": "Deine Sperrliste"
+  },
+  "customInputLabel": {
+    "message": "Zu sperrende Domain"
+  },
+  "customAdd": {
+    "message": "Sperren"
+  },
+  "customEmpty": {
+    "message": "Füge eine Domain hinzu, der du nicht vertraust. Sie wird genauso gesperrt wie die integrierte Liste."
+  },
+  "customInvalid": {
+    "message": "Gib eine gültige Domain ein, zum Beispiel example.com."
+  },
+  "removeAria": {
+    "message": "$DOMAIN$ aus der Liste entfernen",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      }
+    }
+  },
+  "serviceCustom": {
+    "message": "Auf deiner eigenen Sperrliste"
+  },
+  "warningLeadCustom": {
+    "message": "Du hast diese Domain auf deine eigene Sperrliste gesetzt, deshalb hat IP Protection die Seite nicht geladen."
+  },
+  "linkReport": {
+    "message": "Domain melden"
+  },
+  "linkSource": {
+    "message": "Quellcode"
+  }
+}

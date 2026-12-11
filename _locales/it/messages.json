@@ -1,0 +1,169 @@
+{
+  "extDescription": {
+    "message": "Blocca i link IP grabber come Grabify e IPLogger prima che si carichino. Open source, nessun tracciamento, nulla lascia il browser."
+  },
+  "badgeOff": {
+    "message": "off"
+  },
+  "serviceUnknown": {
+    "message": "Servizio di registrazione IP sconosciuto"
+  },
+  "errNoTab": {
+    "message": "Nessuna scheda disponibile"
+  },
+  "errUnknown": {
+    "message": "errore sconosciuto"
+  },
+  "statusLoading": {
+    "message": "Caricamento…"
+  },
+  "statusHintLoading": {
+    "message": "Caricamento delle impostazioni…"
+  },
+  "statusTitleActive": {
+    "message": "Protezione attiva"
+  },
+  "statusTitleOff": {
+    "message": "Protezione disattivata"
+  },
+  "statusHintActive": {
+    "message": "Gli IP grabber noti vengono bloccati."
+  },
+  "statusHintOff": {
+    "message": "Al momento non viene bloccato nulla."
+  },
+  "statusError": {
+    "message": "Errore"
+  },
+  "statusErrorHint": {
+    "message": "Impossibile caricare lo stato: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "toggleLabel": {
+    "message": "Attiva o disattiva la protezione"
+  },
+  "statBlocked": {
+    "message": "Richieste bloccate"
+  },
+  "statWatched": {
+    "message": "Domini monitorati"
+  },
+  "allowlistHeading": {
+    "message": "Domini consentiti"
+  },
+  "allowlistEmpty": {
+    "message": "Nessuna eccezione. Puoi consentire un dominio dalla pagina di avviso."
+  },
+  "allowlistRemove": {
+    "message": "Rimuovi"
+  },
+  "privacyNote": {
+    "message": "Tutto resta su questo dispositivo. Non vengono raccolti dati di navigazione."
+  },
+  "resetCounter": {
+    "message": "Azzera il contatore"
+  },
+  "warningPageTitle": {
+    "message": "Bloccato — IP Protection"
+  },
+  "warningHeading": {
+    "message": "Questo link è stato bloccato"
+  },
+  "warningLead": {
+    "message": "Questo link appartiene a un noto servizio di registrazione IP. Link di questo tipo registrano in silenzio il tuo indirizzo IP, la posizione approssimativa, il browser e il dispositivo, per poi reindirizzarti a una pagina dall'aspetto innocuo."
+  },
+  "labelService": {
+    "message": "Servizio"
+  },
+  "labelDomain": {
+    "message": "Dominio"
+  },
+  "labelUrl": {
+    "message": "Link completo"
+  },
+  "valueUnknown": {
+    "message": "sconosciuto"
+  },
+  "btnBack": {
+    "message": "Indietro"
+  },
+  "btnProceed": {
+    "message": "Apri comunque"
+  },
+  "btnAllow": {
+    "message": "Consenti dominio"
+  },
+  "confirmProceed": {
+    "message": "Sei sicuro? Il sito vedrà il tuo indirizzo IP."
+  },
+  "confirmProceedYes": {
+    "message": "Sì, apri questo link"
+  },
+  "confirmAllow": {
+    "message": "$DOMAIN$ e tutti i suoi sottodomini non verranno più bloccati.",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      }
+    }
+  },
+  "confirmAllowGeneric": {
+    "message": "Questo dominio non verrà più bloccato."
+  },
+  "confirmAllowYes": {
+    "message": "Sì, consenti sempre"
+  },
+  "cancel": {
+    "message": "Annulla"
+  },
+  "warningFooter": {
+    "message": "Tutto viene elaborato localmente. Questa pagina non segnala nulla a nessuno."
+  },
+  "actionFailed": {
+    "message": "Operazione non riuscita: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "customHeading": {
+    "message": "La tua lista di blocco"
+  },
+  "customInputLabel": {
+    "message": "Dominio da bloccare"
+  },
+  "customAdd": {
+    "message": "Blocca"
+  },
+  "customEmpty": {
+    "message": "Aggiungi un dominio di cui non ti fidi. Viene bloccato come quelli dell'elenco integrato."
+  },
+  "customInvalid": {
+    "message": "Inserisci un dominio valido, ad esempio example.com."
+  },
+  "removeAria": {
+    "message": "Rimuovi $DOMAIN$ dall'elenco",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      }
+    }
+  },
+  "serviceCustom": {
+    "message": "Nella tua lista di blocco"
+  },
+  "warningLeadCustom": {
+    "message": "Hai aggiunto questo dominio alla tua lista di blocco, quindi IP Protection ha impedito il caricamento della pagina."
+  },
+  "linkReport": {
+    "message": "Segnala un dominio"
+  },
+  "linkSource": {
+    "message": "Codice sorgente"
+  }
+}

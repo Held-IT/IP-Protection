@@ -1,0 +1,169 @@
+{
+  "extDescription": {
+    "message": "在 Grabify、IPLogger 等 IP 抓取链接加载前将其拦截。开源、无跟踪，任何数据都不会离开你的浏览器。"
+  },
+  "badgeOff": {
+    "message": "关"
+  },
+  "serviceUnknown": {
+    "message": "未知的 IP 记录服务"
+  },
+  "errNoTab": {
+    "message": "没有可用的标签页"
+  },
+  "errUnknown": {
+    "message": "未知错误"
+  },
+  "statusLoading": {
+    "message": "加载中…"
+  },
+  "statusHintLoading": {
+    "message": "正在加载设置…"
+  },
+  "statusTitleActive": {
+    "message": "保护已开启"
+  },
+  "statusTitleOff": {
+    "message": "保护已关闭"
+  },
+  "statusHintActive": {
+    "message": "正在拦截已知的 IP 抓取器。"
+  },
+  "statusHintOff": {
+    "message": "当前没有拦截任何内容。"
+  },
+  "statusError": {
+    "message": "错误"
+  },
+  "statusErrorHint": {
+    "message": "无法加载状态：$ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "toggleLabel": {
+    "message": "开启或关闭保护"
+  },
+  "statBlocked": {
+    "message": "已拦截的请求"
+  },
+  "statWatched": {
+    "message": "监控的域名"
+  },
+  "allowlistHeading": {
+    "message": "已允许的域名"
+  },
+  "allowlistEmpty": {
+    "message": "还没有任何例外。你可以在警告页面中允许某个域名。"
+  },
+  "allowlistRemove": {
+    "message": "移除"
+  },
+  "privacyNote": {
+    "message": "所有数据都留在本机，不会收集任何浏览数据。"
+  },
+  "resetCounter": {
+    "message": "清零计数"
+  },
+  "warningPageTitle": {
+    "message": "已拦截 — IP Protection"
+  },
+  "warningHeading": {
+    "message": "该链接已被拦截"
+  },
+  "warningLead": {
+    "message": "该链接属于已知的 IP 记录服务。这类链接会悄悄记录你的 IP 地址、大致位置、浏览器和设备信息，然后把你转到一个看似无害的页面。"
+  },
+  "labelService": {
+    "message": "服务"
+  },
+  "labelDomain": {
+    "message": "域名"
+  },
+  "labelUrl": {
+    "message": "完整链接"
+  },
+  "valueUnknown": {
+    "message": "未知"
+  },
+  "btnBack": {
+    "message": "返回"
+  },
+  "btnProceed": {
+    "message": "仍然打开"
+  },
+  "btnAllow": {
+    "message": "允许该域名"
+  },
+  "confirmProceed": {
+    "message": "确定吗？该网站将会看到你的 IP 地址。"
+  },
+  "confirmProceedYes": {
+    "message": "是，打开此链接"
+  },
+  "confirmAllow": {
+    "message": "$DOMAIN$ 及其所有子域名将不再被拦截。",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      }
+    }
+  },
+  "confirmAllowGeneric": {
+    "message": "该域名将不再被拦截。"
+  },
+  "confirmAllowYes": {
+    "message": "是，始终允许"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "warningFooter": {
+    "message": "所有处理均在本机完成。本页面不会向任何人报告。"
+  },
+  "actionFailed": {
+    "message": "操作失败：$ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "customHeading": {
+    "message": "我的拦截列表"
+  },
+  "customInputLabel": {
+    "message": "要拦截的域名"
+  },
+  "customAdd": {
+    "message": "拦截"
+  },
+  "customEmpty": {
+    "message": "添加你不信任的域名，它会像内置列表一样被拦截。"
+  },
+  "customInvalid": {
+    "message": "请输入有效的域名，例如 example.com。"
+  },
+  "removeAria": {
+    "message": "从列表中移除 $DOMAIN$",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      }
+    }
+  },
+  "serviceCustom": {
+    "message": "在你的拦截列表中"
+  },
+  "warningLeadCustom": {
+    "message": "你已将此域名加入自己的拦截列表，因此 IP Protection 阻止了该页面加载。"
+  },
+  "linkReport": {
+    "message": "报告域名"
+  },
+  "linkSource": {
+    "message": "源代码"
+  }
+}

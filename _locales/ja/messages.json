@@ -1,0 +1,169 @@
+{
+  "extDescription": {
+    "message": "Grabify や IPLogger などの IP グラバーのリンクを読み込み前にブロックします。オープンソース、トラッキングなし、データはブラウザの外に出ません。"
+  },
+  "badgeOff": {
+    "message": "オフ"
+  },
+  "serviceUnknown": {
+    "message": "不明な IP ロギングサービス"
+  },
+  "errNoTab": {
+    "message": "利用できるタブがありません"
+  },
+  "errUnknown": {
+    "message": "不明なエラー"
+  },
+  "statusLoading": {
+    "message": "読み込み中…"
+  },
+  "statusHintLoading": {
+    "message": "設定を読み込んでいます…"
+  },
+  "statusTitleActive": {
+    "message": "保護は有効です"
+  },
+  "statusTitleOff": {
+    "message": "保護は無効です"
+  },
+  "statusHintActive": {
+    "message": "既知の IP グラバーをブロックしています。"
+  },
+  "statusHintOff": {
+    "message": "現在、何もブロックしていません。"
+  },
+  "statusError": {
+    "message": "エラー"
+  },
+  "statusErrorHint": {
+    "message": "状態を読み込めませんでした: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "toggleLabel": {
+    "message": "保護のオン / オフ"
+  },
+  "statBlocked": {
+    "message": "ブロックしたリクエスト"
+  },
+  "statWatched": {
+    "message": "監視中のドメイン"
+  },
+  "allowlistHeading": {
+    "message": "許可したドメイン"
+  },
+  "allowlistEmpty": {
+    "message": "例外はまだありません。警告ページからドメインを許可できます。"
+  },
+  "allowlistRemove": {
+    "message": "削除"
+  },
+  "privacyNote": {
+    "message": "すべてこの端末内で処理されます。閲覧データは収集しません。"
+  },
+  "resetCounter": {
+    "message": "カウンターをリセット"
+  },
+  "warningPageTitle": {
+    "message": "ブロックしました — IP Protection"
+  },
+  "warningHeading": {
+    "message": "このリンクをブロックしました"
+  },
+  "warningLead": {
+    "message": "このリンクは既知の IP ロギングサービスのものです。この種のリンクは、IP アドレス・おおよその位置情報・ブラウザ・端末の情報をひそかに記録し、その後、無害に見えるページへ転送します。"
+  },
+  "labelService": {
+    "message": "サービス"
+  },
+  "labelDomain": {
+    "message": "ドメイン"
+  },
+  "labelUrl": {
+    "message": "リンク全体"
+  },
+  "valueUnknown": {
+    "message": "不明"
+  },
+  "btnBack": {
+    "message": "戻る"
+  },
+  "btnProceed": {
+    "message": "それでも開く"
+  },
+  "btnAllow": {
+    "message": "ドメインを許可"
+  },
+  "confirmProceed": {
+    "message": "本当によろしいですか？サイトに IP アドレスが知られます。"
+  },
+  "confirmProceedYes": {
+    "message": "はい、このリンクを開く"
+  },
+  "confirmAllow": {
+    "message": "$DOMAIN$ とそのすべてのサブドメインは今後ブロックされません。",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      }
+    }
+  },
+  "confirmAllowGeneric": {
+    "message": "このドメインは今後ブロックされません。"
+  },
+  "confirmAllowYes": {
+    "message": "はい、常に許可する"
+  },
+  "cancel": {
+    "message": "キャンセル"
+  },
+  "warningFooter": {
+    "message": "すべて端末内で処理されます。このページは誰にも情報を送信しません。"
+  },
+  "actionFailed": {
+    "message": "失敗しました: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "customHeading": {
+    "message": "自分のブロックリスト"
+  },
+  "customInputLabel": {
+    "message": "ブロックするドメイン"
+  },
+  "customAdd": {
+    "message": "ブロック"
+  },
+  "customEmpty": {
+    "message": "信頼できないドメインを追加すると、組み込みリストと同じようにブロックされます。"
+  },
+  "customInvalid": {
+    "message": "有効なドメインを入力してください（例: example.com）。"
+  },
+  "removeAria": {
+    "message": "$DOMAIN$ をリストから削除",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      }
+    }
+  },
+  "serviceCustom": {
+    "message": "自分のブロックリストに登録済み"
+  },
+  "warningLeadCustom": {
+    "message": "このドメインは自分のブロックリストに登録されているため、IP Protection がページの読み込みを止めました。"
+  },
+  "linkReport": {
+    "message": "ドメインを報告"
+  },
+  "linkSource": {
+    "message": "ソースコード"
+  }
+}

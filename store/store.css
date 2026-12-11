@@ -1,0 +1,249 @@
+/* Layout for the Chrome Web Store images. Rendered by scripts/render-assets.mjs. */
+
+:root {
+  --paper: #f6f5f2;
+  --ink: #16181d;
+  --muted: #55585f;
+  --line: #e2dfd8;
+  --accent: #ff5b14;
+  --font: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #121316;
+    --ink: #ecebe6;
+    --muted: #a4a6ab;
+    --line: #2a2d33;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: var(--font);
+  color: var(--ink);
+  background: var(--paper);
+}
+
+/* --- Screenshot layout (1280 x 800) ---------------------------------------- */
+
+.shot {
+  display: grid;
+  grid-template-columns: 400px 1fr;
+  gap: 56px;
+  align-items: center;
+  height: 100%;
+  padding: 0 64px 0 80px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 36px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.brand img {
+  width: 32px;
+  height: 32px;
+  border-radius: 7px;
+}
+
+.headline {
+  margin: 0;
+  font-size: 44px;
+  font-weight: 650;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+}
+
+.headline::after {
+  content: '';
+  display: block;
+  width: 44px;
+  height: 4px;
+  margin-top: 26px;
+  background: var(--accent);
+}
+
+.sub {
+  margin: 22px 0 0;
+  font-size: 19px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.frame {
+  overflow: hidden;
+  height: 640px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 12px 32px rgba(0, 0, 0, 0.06);
+}
+
+.frame__bar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  height: 42px;
+  padding: 0 14px;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.frame__dots {
+  display: flex;
+  gap: 6px;
+}
+
+.frame__dots span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--line);
+}
+
+.frame__url {
+  flex: 1;
+  overflow: hidden;
+  padding: 5px 12px;
+  border-radius: 6px;
+  background: rgba(127, 127, 127, 0.1);
+  font-family: ui-monospace, Consolas, monospace;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.frame__ext {
+  width: 22px;
+  height: 22px;
+  border-radius: 5px;
+}
+
+.frame iframe {
+  display: block;
+  width: 100%;
+  height: calc(100% - 42px);
+  border: 0;
+}
+
+.stage {
+  position: relative;
+}
+
+.popup-card {
+  position: absolute;
+  top: 50px;
+  right: 18px;
+  width: 342px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.06), 0 18px 40px rgba(0, 0, 0, 0.16);
+}
+
+.popup-card iframe {
+  display: block;
+  width: 340px;
+  height: 500px;
+  border: 0;
+}
+
+.page-placeholder {
+  padding: 40px 48px;
+}
+
+.page-placeholder div {
+  height: 14px;
+  margin-bottom: 14px;
+  border-radius: 4px;
+  background: var(--line);
+}
+
+/* --- Promo tiles ------------------------------------------------------------- */
+
+.promo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+  color: #f4f1ea;
+  background: #16181d;
+}
+
+.promo--small {
+  padding: 0 36px;
+}
+
+.promo--small img {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 22px;
+  border-radius: 13px;
+}
+
+.promo--small h1 {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+.promo--small p {
+  margin: 8px 0 0;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #b9b8b2;
+}
+
+.promo--marquee {
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 72px;
+  padding: 0 130px;
+}
+
+.promo--marquee img {
+  width: 220px;
+  height: 220px;
+  border-radius: 48px;
+}
+
+.promo--marquee h1 {
+  margin: 0;
+  font-size: 64px;
+  font-weight: 650;
+  letter-spacing: -0.03em;
+}
+
+.promo--marquee h1::after {
+  content: '';
+  display: block;
+  width: 64px;
+  height: 5px;
+  margin: 26px 0;
+  background: var(--accent);
+}
+
+.promo--marquee p {
+  max-width: 720px;
+  margin: 0;
+  font-size: 26px;
+  line-height: 1.4;
+  color: #b9b8b2;
+}

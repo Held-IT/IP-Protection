@@ -1,0 +1,169 @@
+{
+  "extDescription": {
+    "message": "Bloqueia links de IP grabber como Grabify e IPLogger antes de carregarem. Código aberto, sem rastreamento, nada sai do navegador."
+  },
+  "badgeOff": {
+    "message": "off"
+  },
+  "serviceUnknown": {
+    "message": "Serviço de registro de IP desconhecido"
+  },
+  "errNoTab": {
+    "message": "Nenhuma aba disponível"
+  },
+  "errUnknown": {
+    "message": "erro desconhecido"
+  },
+  "statusLoading": {
+    "message": "Carregando…"
+  },
+  "statusHintLoading": {
+    "message": "Carregando as configurações…"
+  },
+  "statusTitleActive": {
+    "message": "Proteção ativa"
+  },
+  "statusTitleOff": {
+    "message": "Proteção desativada"
+  },
+  "statusHintActive": {
+    "message": "IP grabbers conhecidos estão sendo bloqueados."
+  },
+  "statusHintOff": {
+    "message": "Nada está sendo bloqueado no momento."
+  },
+  "statusError": {
+    "message": "Erro"
+  },
+  "statusErrorHint": {
+    "message": "Não foi possível carregar o status: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "toggleLabel": {
+    "message": "Ativar ou desativar a proteção"
+  },
+  "statBlocked": {
+    "message": "Solicitações bloqueadas"
+  },
+  "statWatched": {
+    "message": "Domínios monitorados"
+  },
+  "allowlistHeading": {
+    "message": "Domínios permitidos"
+  },
+  "allowlistEmpty": {
+    "message": "Ainda não há exceções. Você pode permitir um domínio na página de aviso."
+  },
+  "allowlistRemove": {
+    "message": "Remover"
+  },
+  "privacyNote": {
+    "message": "Tudo fica neste dispositivo. Nenhum dado de navegação é coletado."
+  },
+  "resetCounter": {
+    "message": "Zerar o contador"
+  },
+  "warningPageTitle": {
+    "message": "Bloqueado — IP Protection"
+  },
+  "warningHeading": {
+    "message": "Este link foi bloqueado"
+  },
+  "warningLead": {
+    "message": "Este link pertence a um serviço conhecido de registro de IP. Links assim registram silenciosamente seu endereço IP, localização aproximada, navegador e dispositivo, e depois encaminham você para uma página de aparência inofensiva."
+  },
+  "labelService": {
+    "message": "Serviço"
+  },
+  "labelDomain": {
+    "message": "Domínio"
+  },
+  "labelUrl": {
+    "message": "Link completo"
+  },
+  "valueUnknown": {
+    "message": "desconhecido"
+  },
+  "btnBack": {
+    "message": "Voltar"
+  },
+  "btnProceed": {
+    "message": "Abrir mesmo assim"
+  },
+  "btnAllow": {
+    "message": "Permitir domínio"
+  },
+  "confirmProceed": {
+    "message": "Tem certeza? O site verá seu endereço IP."
+  },
+  "confirmProceedYes": {
+    "message": "Sim, abrir este link"
+  },
+  "confirmAllow": {
+    "message": "$DOMAIN$ e todos os seus subdomínios deixarão de ser bloqueados.",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      }
+    }
+  },
+  "confirmAllowGeneric": {
+    "message": "Este domínio deixará de ser bloqueado."
+  },
+  "confirmAllowYes": {
+    "message": "Sim, permitir sempre"
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "warningFooter": {
+    "message": "Tudo é processado localmente. Esta página não informa nada a ninguém."
+  },
+  "actionFailed": {
+    "message": "Falhou: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "customHeading": {
+    "message": "Sua lista de bloqueio"
+  },
+  "customInputLabel": {
+    "message": "Domínio a bloquear"
+  },
+  "customAdd": {
+    "message": "Bloquear"
+  },
+  "customEmpty": {
+    "message": "Adicione um domínio em que você não confia. Ele é bloqueado da mesma forma que a lista integrada."
+  },
+  "customInvalid": {
+    "message": "Digite um domínio válido, por exemplo example.com."
+  },
+  "removeAria": {
+    "message": "Remover $DOMAIN$ da lista",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      }
+    }
+  },
+  "serviceCustom": {
+    "message": "Na sua lista de bloqueio"
+  },
+  "warningLeadCustom": {
+    "message": "Você adicionou este domínio à sua lista de bloqueio, então o IP Protection impediu o carregamento da página."
+  },
+  "linkReport": {
+    "message": "Denunciar um domínio"
+  },
+  "linkSource": {
+    "message": "Código-fonte"
+  }
+}

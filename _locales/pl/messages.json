@@ -1,0 +1,169 @@
+{
+  "extDescription": {
+    "message": "Blokuje linki IP grabberów, np. Grabify i IPLogger, zanim się wczytają. Open source, bez śledzenia, dane zostają w przeglądarce."
+  },
+  "badgeOff": {
+    "message": "wył."
+  },
+  "serviceUnknown": {
+    "message": "Nieznana usługa rejestrowania IP"
+  },
+  "errNoTab": {
+    "message": "Brak dostępnej karty"
+  },
+  "errUnknown": {
+    "message": "nieznany błąd"
+  },
+  "statusLoading": {
+    "message": "Wczytywanie…"
+  },
+  "statusHintLoading": {
+    "message": "Wczytywanie ustawień…"
+  },
+  "statusTitleActive": {
+    "message": "Ochrona włączona"
+  },
+  "statusTitleOff": {
+    "message": "Ochrona wyłączona"
+  },
+  "statusHintActive": {
+    "message": "Znane IP grabbery są blokowane."
+  },
+  "statusHintOff": {
+    "message": "W tej chwili nic nie jest blokowane."
+  },
+  "statusError": {
+    "message": "Błąd"
+  },
+  "statusErrorHint": {
+    "message": "Nie udało się wczytać stanu: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "toggleLabel": {
+    "message": "Włącz lub wyłącz ochronę"
+  },
+  "statBlocked": {
+    "message": "Zablokowane żądania"
+  },
+  "statWatched": {
+    "message": "Monitorowane domeny"
+  },
+  "allowlistHeading": {
+    "message": "Dozwolone domeny"
+  },
+  "allowlistEmpty": {
+    "message": "Nie ma jeszcze żadnych wyjątków. Domenę możesz dodać na stronie ostrzeżenia."
+  },
+  "allowlistRemove": {
+    "message": "Usuń"
+  },
+  "privacyNote": {
+    "message": "Wszystko zostaje na tym urządzeniu. Żadne dane przeglądania nie są zbierane."
+  },
+  "resetCounter": {
+    "message": "Wyzeruj licznik"
+  },
+  "warningPageTitle": {
+    "message": "Zablokowano — IP Protection"
+  },
+  "warningHeading": {
+    "message": "Ten link został zablokowany"
+  },
+  "warningLead": {
+    "message": "Ten link należy do znanej usługi rejestrowania adresów IP. Takie linki po cichu zapisują Twój adres IP, przybliżoną lokalizację, przeglądarkę i urządzenie, a następnie przekierowują Cię na niewinnie wyglądającą stronę."
+  },
+  "labelService": {
+    "message": "Usługa"
+  },
+  "labelDomain": {
+    "message": "Domena"
+  },
+  "labelUrl": {
+    "message": "Pełny link"
+  },
+  "valueUnknown": {
+    "message": "nieznane"
+  },
+  "btnBack": {
+    "message": "Wstecz"
+  },
+  "btnProceed": {
+    "message": "Otwórz mimo to"
+  },
+  "btnAllow": {
+    "message": "Zezwól na domenę"
+  },
+  "confirmProceed": {
+    "message": "Na pewno? Witryna zobaczy wtedy Twój adres IP."
+  },
+  "confirmProceedYes": {
+    "message": "Tak, otwórz ten link"
+  },
+  "confirmAllow": {
+    "message": "$DOMAIN$ i wszystkie jej subdomeny nie będą już blokowane.",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      }
+    }
+  },
+  "confirmAllowGeneric": {
+    "message": "Ta domena nie będzie już blokowana."
+  },
+  "confirmAllowYes": {
+    "message": "Tak, zawsze zezwalaj"
+  },
+  "cancel": {
+    "message": "Anuluj"
+  },
+  "warningFooter": {
+    "message": "Wszystko jest przetwarzane lokalnie. Ta strona nikomu niczego nie zgłasza."
+  },
+  "actionFailed": {
+    "message": "Niepowodzenie: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "customHeading": {
+    "message": "Twoja lista blokowanych"
+  },
+  "customInputLabel": {
+    "message": "Domena do zablokowania"
+  },
+  "customAdd": {
+    "message": "Zablokuj"
+  },
+  "customEmpty": {
+    "message": "Dodaj domenę, której nie ufasz. Będzie blokowana tak samo jak wbudowana lista."
+  },
+  "customInvalid": {
+    "message": "Wpisz prawidłową domenę, na przykład example.com."
+  },
+  "removeAria": {
+    "message": "Usuń $DOMAIN$ z listy",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      }
+    }
+  },
+  "serviceCustom": {
+    "message": "Na Twojej liście blokowanych"
+  },
+  "warningLeadCustom": {
+    "message": "Ta domena jest na Twojej liście blokowanych, więc IP Protection zatrzymało wczytywanie strony."
+  },
+  "linkReport": {
+    "message": "Zgłoś domenę"
+  },
+  "linkSource": {
+    "message": "Kod źródłowy"
+  }
+}

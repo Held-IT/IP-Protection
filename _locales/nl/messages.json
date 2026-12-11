@@ -1,0 +1,169 @@
+{
+  "extDescription": {
+    "message": "Houdt IP-grabberlinks zoals Grabify en IPLogger tegen voordat ze laden. Open source, geen tracking, niets verlaat je browser."
+  },
+  "badgeOff": {
+    "message": "uit"
+  },
+  "serviceUnknown": {
+    "message": "Onbekende IP-loggerdienst"
+  },
+  "errNoTab": {
+    "message": "Geen tabblad beschikbaar"
+  },
+  "errUnknown": {
+    "message": "onbekende fout"
+  },
+  "statusLoading": {
+    "message": "Laden…"
+  },
+  "statusHintLoading": {
+    "message": "Instellingen laden…"
+  },
+  "statusTitleActive": {
+    "message": "Bescherming actief"
+  },
+  "statusTitleOff": {
+    "message": "Bescherming uit"
+  },
+  "statusHintActive": {
+    "message": "Bekende IP-grabbers worden geblokkeerd."
+  },
+  "statusHintOff": {
+    "message": "Er wordt op dit moment niets geblokkeerd."
+  },
+  "statusError": {
+    "message": "Fout"
+  },
+  "statusErrorHint": {
+    "message": "Kon status niet laden: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "toggleLabel": {
+    "message": "Bescherming aan- of uitzetten"
+  },
+  "statBlocked": {
+    "message": "Geblokkeerde verzoeken"
+  },
+  "statWatched": {
+    "message": "Bewaakte domeinen"
+  },
+  "allowlistHeading": {
+    "message": "Toegestane domeinen"
+  },
+  "allowlistEmpty": {
+    "message": "Nog geen uitzonderingen. Je kunt een domein toestaan vanaf de waarschuwingspagina."
+  },
+  "allowlistRemove": {
+    "message": "Verwijderen"
+  },
+  "privacyNote": {
+    "message": "Alles blijft op dit apparaat. Er worden geen browsegegevens verzameld."
+  },
+  "resetCounter": {
+    "message": "Teller wissen"
+  },
+  "warningPageTitle": {
+    "message": "Geblokkeerd — IP Protection"
+  },
+  "warningHeading": {
+    "message": "Deze link is geblokkeerd"
+  },
+  "warningLead": {
+    "message": "Deze link hoort bij een bekende IP-loggerdienst. Zulke links registreren stilletjes je IP-adres, geschatte locatie, browser en apparaat, en sturen je daarna door naar een onschuldig ogende pagina."
+  },
+  "labelService": {
+    "message": "Dienst"
+  },
+  "labelDomain": {
+    "message": "Domein"
+  },
+  "labelUrl": {
+    "message": "Volledige link"
+  },
+  "valueUnknown": {
+    "message": "onbekend"
+  },
+  "btnBack": {
+    "message": "Terug"
+  },
+  "btnProceed": {
+    "message": "Toch openen"
+  },
+  "btnAllow": {
+    "message": "Domein toestaan"
+  },
+  "confirmProceed": {
+    "message": "Weet je het zeker? De site ziet dan je IP-adres."
+  },
+  "confirmProceedYes": {
+    "message": "Ja, open deze link"
+  },
+  "confirmAllow": {
+    "message": "$DOMAIN$ en alle subdomeinen worden voortaan niet meer geblokkeerd.",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      }
+    }
+  },
+  "confirmAllowGeneric": {
+    "message": "Dit domein wordt voortaan niet meer geblokkeerd."
+  },
+  "confirmAllowYes": {
+    "message": "Ja, altijd toestaan"
+  },
+  "cancel": {
+    "message": "Annuleren"
+  },
+  "warningFooter": {
+    "message": "Alles wordt lokaal verwerkt. Deze pagina meldt niets aan wie dan ook."
+  },
+  "actionFailed": {
+    "message": "Mislukt: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "customHeading": {
+    "message": "Je eigen blokkeerlijst"
+  },
+  "customInputLabel": {
+    "message": "Te blokkeren domein"
+  },
+  "customAdd": {
+    "message": "Blokkeren"
+  },
+  "customEmpty": {
+    "message": "Voeg een domein toe dat je niet vertrouwt. Het wordt net zo geblokkeerd als de ingebouwde lijst."
+  },
+  "customInvalid": {
+    "message": "Vul een geldig domein in, bijvoorbeeld voorbeeld.nl."
+  },
+  "removeAria": {
+    "message": "$DOMAIN$ van de lijst verwijderen",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      }
+    }
+  },
+  "serviceCustom": {
+    "message": "Op je eigen blokkeerlijst"
+  },
+  "warningLeadCustom": {
+    "message": "Je hebt dit domein op je eigen blokkeerlijst gezet, dus IP Protection heeft de pagina tegengehouden."
+  },
+  "linkReport": {
+    "message": "Domein melden"
+  },
+  "linkSource": {
+    "message": "Broncode"
+  }
+}

@@ -1,0 +1,250 @@
+/**
+ * Shared styles for the popup and the warning page.
+ *
+ * Neutral, paper-like surfaces with one accent colour taken from the logo.
+ * Follows the operating system's light/dark preference.
+ */
+
+:root {
+  --bg: #f6f5f2;
+  --surface: #ffffff;
+  --surface-sunken: #efede8;
+  --border: #e2dfd8;
+  --border-strong: #cfcbc2;
+
+  --text: #16181d;
+  --text-muted: #55585f;
+  --text-dim: #85878c;
+
+  --accent: #d9440a;
+  --accent-text: #b8390a;
+  --ok: #1f7a4d;
+  --danger: #b4321c;
+  --danger-bg: #fbeee9;
+
+  --focus: #2f6fdf;
+
+  --radius: 6px;
+  --radius-lg: 10px;
+
+  --font: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --mono: ui-monospace, 'SF Mono', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace;
+
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121316;
+    --surface: #1a1c20;
+    --surface-sunken: #0e0f11;
+    --border: #2a2d33;
+    --border-strong: #3a3d44;
+
+    --text: #ecebe6;
+    --text-muted: #a4a6ab;
+    --text-dim: #74767c;
+
+    --accent: #ff6a2b;
+    --accent-text: #ff8650;
+    --ok: #4cb782;
+    --danger: #ff7a62;
+    --danger-bg: #2a1814;
+
+    --focus: #6b9cff;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg);
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 2px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.mono {
+  font-family: var(--mono);
+  font-size: 0.93em;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* --- Buttons -------------------------------------------------------------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 0 14px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  font: inherit;
+  font-weight: 500;
+  color: var(--text);
+  background: var(--surface);
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--surface-sunken);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn--primary {
+  border-color: var(--text);
+  color: var(--bg);
+  background: var(--text);
+}
+
+.btn--primary:hover {
+  background: var(--text-muted);
+  border-color: var(--text-muted);
+}
+
+.btn--danger {
+  border-color: var(--danger);
+  color: #fff;
+  background: var(--danger);
+}
+
+.btn--danger:hover {
+  filter: brightness(1.08);
+  background: var(--danger);
+}
+
+.btn--small {
+  min-height: 28px;
+  padding: 0 10px;
+  font-size: 13px;
+}
+
+.link {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: var(--text-muted);
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong);
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.link:hover {
+  color: var(--text);
+  text-decoration-color: currentColor;
+}
+
+/* --- Switch --------------------------------------------------------------- */
+
+.switch {
+  position: relative;
+  display: inline-flex;
+  flex: none;
+  cursor: pointer;
+}
+
+.switch input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.switch__track {
+  width: 36px;
+  height: 20px;
+  padding: 2px;
+  border-radius: 10px;
+  background: var(--border-strong);
+  transition: background-color 0.12s;
+}
+
+.switch__thumb {
+  display: block;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #fff;
+  transition: transform 0.12s;
+}
+
+.switch input:checked + .switch__track {
+  background: var(--ok);
+}
+
+.switch input:checked + .switch__track .switch__thumb {
+  transform: translateX(16px);
+}
+
+[dir='rtl'] .switch input:checked + .switch__track .switch__thumb {
+  transform: translateX(-16px);
+}
+
+.switch input:focus-visible + .switch__track {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

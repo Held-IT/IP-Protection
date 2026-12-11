@@ -1,0 +1,32 @@
+name: Report an IP logger domain
+description: Suggest a domain for the built-in blocklist.
+title: 'Domain: '
+labels: [blocklist]
+body:
+  - type: input
+    id: domain
+    attributes:
+      label: Domain
+      description: Just the domain, e.g. grabify.link. Please don't paste a full tracking link.
+      placeholder: example-logger.com
+    validations:
+      required: true
+  - type: input
+    id: service
+    attributes:
+      label: Service
+      description: Which IP logging service runs it, if you know (Grabify, IPLogger, …).
+  - type: textarea
+    id: evidence
+    attributes:
+      label: How do you know?
+      description: A public source, a screenshot of the service offering this domain, or how you ran into it.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: The domain is not a legitimate site that only happens to show your IP address (like ipinfo.io).
+          required: true

@@ -1,0 +1,145 @@
+/* Warning page shown instead of a blocked link. */
+
+body {
+  min-height: 100vh;
+}
+
+.page {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 12vh 24px 48px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 28px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.brand img {
+  border-radius: 4px;
+}
+
+h1 {
+  font-size: 26px;
+  letter-spacing: -0.015em;
+}
+
+h1::before {
+  content: '';
+  display: block;
+  width: 32px;
+  height: 3px;
+  margin-bottom: 16px;
+  background: var(--accent);
+}
+
+.lead {
+  margin-top: 10px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+/* --- Blocked target --------------------------------------------------------- */
+
+.target {
+  margin: 24px 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.target__row {
+  display: grid;
+  grid-template-columns: minmax(90px, max-content) 1fr;
+  gap: 16px;
+  padding: 10px 16px;
+}
+
+.target__row + .target__row {
+  border-top: 1px solid var(--border);
+}
+
+.target dt {
+  color: var(--text-muted);
+}
+
+.target dd {
+  margin: 0;
+  min-width: 0;
+  font-weight: 500;
+}
+
+.target__domain {
+  color: var(--accent-text);
+}
+
+.target__url {
+  font-weight: 400 !important;
+  color: var(--text-muted);
+  overflow-wrap: anywhere;
+}
+
+/* --- Actions ---------------------------------------------------------------- */
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 20px;
+}
+
+.actions .btn {
+  min-height: 38px;
+  padding: 0 22px;
+}
+
+.confirm {
+  margin-top: 18px;
+  padding: 14px 16px;
+  border: 1px solid var(--danger);
+  border-radius: var(--radius-lg);
+  background: var(--danger-bg);
+}
+
+.confirm__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.error {
+  margin-top: 8px;
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--danger);
+}
+
+.foot {
+  margin-top: 40px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  font-size: 12.5px;
+  color: var(--text-dim);
+}
+
+@media (max-width: 520px) {
+  .page {
+    padding-top: 32px;
+  }
+
+  .target__row {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+
+  .actions .btn {
+    flex: 1 1 100%;
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "extDescription": {
+    "message": "Stops IP grabber links like Grabify and IPLogger before they load. Open source, no tracking, nothing leaves your browser.",
+    "description": "Extension description, shown in chrome://extensions and the Web Store."
+  },
+  "badgeOff": {
+    "message": "off",
+    "description": "Toolbar badge shown when protection is switched off. Keep to 4 characters or fewer."
+  },
+  "serviceUnknown": {
+    "message": "Unknown IP logging service",
+    "description": "Fallback name when the blocked domain has no known service label."
+  },
+  "errNoTab": {
+    "message": "No tab available",
+    "description": "Error shown when an action cannot find the tab it belongs to."
+  },
+  "errUnknown": {
+    "message": "unknown error",
+    "description": "Fallback used inside the 'actionFailed' message."
+  },
+  "statusLoading": {
+    "message": "Loading…",
+    "description": "Popup status pill before the state has loaded."
+  },
+  "statusHintLoading": {
+    "message": "Loading settings…",
+    "description": "Popup hint line before the state has loaded."
+  },
+  "statusTitleActive": {
+    "message": "Protection active",
+    "description": "Popup heading when protection is on."
+  },
+  "statusTitleOff": {
+    "message": "Protection off",
+    "description": "Popup heading when protection is off."
+  },
+  "statusHintActive": {
+    "message": "Known IP grabbers are being blocked.",
+    "description": "Popup hint line when protection is on."
+  },
+  "statusHintOff": {
+    "message": "Nothing is being blocked right now.",
+    "description": "Popup hint line when protection is off."
+  },
+  "statusError": {
+    "message": "Error",
+    "description": "Popup status pill when the state could not be loaded."
+  },
+  "statusErrorHint": {
+    "message": "Could not load status: $ERROR$",
+    "description": "Popup hint line when the state could not be loaded.",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Receiving end does not exist."
+      }
+    }
+  },
+  "toggleLabel": {
+    "message": "Turn protection on or off",
+    "description": "Accessible label for the popup's on/off switch."
+  },
+  "statBlocked": {
+    "message": "Blocked requests",
+    "description": "Label under the counter of blocked requests."
+  },
+  "statWatched": {
+    "message": "Domains watched",
+    "description": "Label under the number of domains in the blocklist."
+  },
+  "allowlistHeading": {
+    "message": "Allowed domains",
+    "description": "Heading of the allowlist section in the popup."
+  },
+  "allowlistEmpty": {
+    "message": "No exceptions yet. You can allow a domain from the warning page.",
+    "description": "Shown when the allowlist is empty."
+  },
+  "allowlistRemove": {
+    "message": "Remove",
+    "description": "Button that removes one domain from the allowlist."
+  },
+  "privacyNote": {
+    "message": "Everything stays on this device. No browsing data is collected.",
+    "description": "Privacy line at the bottom of the popup."
+  },
+  "resetCounter": {
+    "message": "Clear counter",
+    "description": "Button that resets the blocked-request counter to zero."
+  },
+  "warningPageTitle": {
+    "message": "Blocked — IP Protection",
+    "description": "Browser tab title of the warning page."
+  },
+  "warningHeading": {
+    "message": "This link has been blocked",
+    "description": "Main heading of the warning page."
+  },
+  "warningLead": {
+    "message": "This link belongs to a known IP logging service. Links like these quietly record your IP address, approximate location, browser and device, and then forward you to an innocent-looking page.",
+    "description": "Explanation paragraph on the warning page."
+  },
+  "labelService": {
+    "message": "Service",
+    "description": "Row label: the name of the IP logging service."
+  },
+  "labelDomain": {
+    "message": "Domain",
+    "description": "Row label: the blocked domain."
+  },
+  "labelUrl": {
+    "message": "Full link",
+    "description": "Row label: the complete blocked URL."
+  },
+  "valueUnknown": {
+    "message": "unknown",
+    "description": "Placeholder value when the domain or URL could not be determined."
+  },
+  "btnBack": {
+    "message": "Back",
+    "description": "Warning page: return to the previous page."
+  },
+  "btnProceed": {
+    "message": "Open anyway",
+    "description": "Warning page: open the blocked link once."
+  },
+  "btnAllow": {
+    "message": "Allow domain",
+    "description": "Warning page: add the domain to the allowlist permanently."
+  },
+  "confirmProceed": {
+    "message": "Are you sure? The site will see your IP address.",
+    "description": "Confirmation text before opening a blocked link once."
+  },
+  "confirmProceedYes": {
+    "message": "Yes, open this link",
+    "description": "Confirms opening the blocked link once."
+  },
+  "confirmAllow": {
+    "message": "$DOMAIN$ and all its subdomains will no longer be blocked.",
+    "description": "Confirmation text before adding a domain to the allowlist.",
+    "placeholders": {
+      "domain": {
+        "content": "$1",
+        "example": "grabify.link"
+      }
+    }
+  },
+  "confirmAllowGeneric": {
+    "message": "This domain will no longer be blocked.",
+    "description": "Used instead of 'confirmAllow' when the domain is unknown."
+  },
+  "confirmAllowYes": {
+    "message": "Yes, always allow",
+    "description": "Confirms adding the domain to the allowlist."
+  },
+  "cancel": {
+    "message": "Cancel",
+    "description": "Dismisses a confirmation on the warning page."
+  },
+  "warningFooter": {
+    "message": "Everything is processed locally. This page reports nothing to anyone.",
+    "description": "Privacy line at the bottom of the warning page."
+  },
+  "actionFailed": {
+    "message": "Failed: $ERROR$",
+    "description": "Shown when an action on the warning page could not be completed.",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "No tab available"
+      }
+    }
+  },
+  "customHeading": {
+    "message": "Your blocklist",
+    "description": "Popup: heading of the list of domains the user blocks themselves."
+  },
+  "customInputLabel": {
+    "message": "Domain to block",
+    "description": "Accessible label of the input where users type a domain to block."
+  },
+  "customAdd": {
+    "message": "Block",
+    "description": "Popup: button that adds the typed domain to the user blocklist."
+  },
+  "customEmpty": {
+    "message": "Add any domain you don't trust. It is blocked the same way as the built-in list.",
+    "description": "Popup: shown when the user blocklist is empty."
+  },
+  "customInvalid": {
+    "message": "Enter a valid domain, for example example.com.",
+    "description": "Popup: shown when the typed domain is not valid. Keep \"example.com\" or use a local example domain."
+  },
+  "removeAria": {
+    "message": "Remove $DOMAIN$ from the list",
+    "description": "Accessible label for the remove button next to a domain in either list.",
+    "placeholders": {
+      "domain": {
+        "content": "$1",
+        "example": "grabify.link"
+      }
+    }
+  },
+  "serviceCustom": {
+    "message": "On your own blocklist",
+    "description": "Warning page: shown as the service name when the domain comes from the user blocklist."
+  },
+  "warningLeadCustom": {
+    "message": "You added this domain to your own blocklist, so IP Protection stopped the page from loading.",
+    "description": "Warning page: explanation shown instead of warningLead when the domain comes from the user blocklist."
+  },
+  "linkReport": {
+    "message": "Report a domain",
+    "description": "Popup footer link: opens a form to report a new IP logger domain."
+  },
+  "linkSource": {
+    "message": "Source code",
+    "description": "Popup footer link: opens the source code repository."
+  }
+}

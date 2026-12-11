@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>IP Protection</title>
+    <link rel="stylesheet" href="../styles/theme.css" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="head">
+      <img class="logo" src="../../icons/icon48.png" width="24" height="24" alt="" />
+      <h1 class="name">IP Protection</h1>
+      <label class="switch" for="toggle">
+        <input type="checkbox" id="toggle" />
+        <span class="switch__track" aria-hidden="true"><span class="switch__thumb"></span></span>
+        <span class="sr-only" data-i18n="toggleLabel">Turn protection on or off</span>
+      </label>
+    </header>
+
+    <section class="status" id="status" aria-live="polite">
+      <p class="status__title">
+        <span class="status__dot" aria-hidden="true"></span>
+        <span id="status-title" data-i18n="statusLoading">Loading…</span>
+      </p>
+      <p class="status__hint" id="status-hint" data-i18n="statusHintLoading">Loading settings…</p>
+    </section>
+
+    <dl class="stats">
+      <div class="stat">
+        <dt data-i18n="statBlocked">Blocked requests</dt>
+        <dd id="blocked-count">0</dd>
+      </div>
+      <div class="stat">
+        <dt data-i18n="statWatched">Domains watched</dt>
+        <dd id="blocklist-size">0</dd>
+      </div>
+    </dl>
+
+    <section class="section">
+      <h2 data-i18n="customHeading">Your blocklist</h2>
+      <form class="add" id="custom-form" novalidate>
+        <label class="sr-only" for="custom-input" data-i18n="customInputLabel">Domain to block</label>
+        <input
+          class="add__input mono"
+          id="custom-input"
+          type="text"
+          inputmode="url"
+          autocomplete="off"
+          spellcheck="false"
+          dir="ltr"
+          placeholder="example.com"
+        />
+        <button class="btn btn--small" type="submit" data-i18n="customAdd">Block</button>
+      </form>
+      <p class="error" id="custom-error" role="alert" hidden></p>
+      <ul class="list" id="custom-list"></ul>
+      <p class="empty" id="custom-empty" data-i18n="customEmpty">
+        Add any domain you don't trust. It is blocked the same way as the built-in list.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2 data-i18n="allowlistHeading">Allowed domains</h2>
+      <ul class="list" id="allowlist"></ul>
+      <p class="empty" id="allowlist-empty" data-i18n="allowlistEmpty">
+        No exceptions yet. You can allow a domain from the warning page.
+      </p>
+    </section>
+
+    <footer class="foot">
+      <p data-i18n="privacyNote">Everything stays on this device. No browsing data is collected.</p>
+      <nav class="foot__links">
+        <button class="link" id="reset" type="button" data-i18n="resetCounter">Clear counter</button>
+        <a class="link" id="report" target="_blank" rel="noopener" data-i18n="linkReport">Report a domain</a>
+        <a class="link" id="source" target="_blank" rel="noopener" data-i18n="linkSource">Source code</a>
+      </nav>
+    </footer>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

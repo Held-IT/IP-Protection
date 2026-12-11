@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-i18n="warningPageTitle">Blocked — IP Protection</title>
+    <link rel="icon" href="../../icons/icon32.png" />
+    <link rel="stylesheet" href="../styles/theme.css" />
+    <link rel="stylesheet" href="warning.css" />
+  </head>
+  <body>
+    <main class="page" role="alertdialog" aria-labelledby="title" aria-describedby="lead">
+      <p class="brand">
+        <img src="../../icons/icon48.png" width="20" height="20" alt="" />
+        IP Protection
+      </p>
+
+      <h1 id="title" data-i18n="warningHeading">This link has been blocked</h1>
+
+      <p id="lead" class="lead" data-i18n="warningLead">
+        This link belongs to a known IP logging service. Links like these quietly record your IP
+        address, approximate location, browser and device, and then forward you to an
+        innocent-looking page.
+      </p>
+
+      <dl class="target">
+        <div class="target__row">
+          <dt data-i18n="labelService">Service</dt>
+          <dd id="service">—</dd>
+        </div>
+        <div class="target__row">
+          <dt data-i18n="labelDomain">Domain</dt>
+          <dd class="mono target__domain" id="domain" dir="ltr">—</dd>
+        </div>
+        <div class="target__row">
+          <dt data-i18n="labelUrl">Full link</dt>
+          <dd class="mono target__url" id="url" dir="ltr">—</dd>
+        </div>
+      </dl>
+
+      <div class="actions">
+        <button class="btn btn--primary" id="back" type="button" data-i18n="btnBack">Back</button>
+        <button class="link" id="proceed" type="button" data-i18n="btnProceed">Open anyway</button>
+        <button class="link" id="allow" type="button" data-i18n="btnAllow">Allow domain</button>
+      </div>
+
+      <div class="confirm" id="confirm" hidden>
+        <p data-i18n="confirmProceed">Are you sure? The site will see your IP address.</p>
+        <div class="confirm__actions">
+          <button class="btn btn--danger btn--small" id="proceed-confirm" type="button" data-i18n="confirmProceedYes">
+            Yes, open this link
+          </button>
+          <button class="btn btn--small" id="proceed-cancel" type="button" data-i18n="cancel">Cancel</button>
+        </div>
+      </div>
+
+      <div class="confirm" id="confirm-allow" hidden>
+        <p id="confirm-allow-text"></p>
+        <div class="confirm__actions">
+          <button class="btn btn--danger btn--small" id="allow-confirm" type="button" data-i18n="confirmAllowYes">
+            Yes, always allow
+          </button>
+          <button class="btn btn--small" id="allow-cancel" type="button" data-i18n="cancel">Cancel</button>
+        </div>
+      </div>
+
+      <p class="foot" data-i18n="warningFooter">
+        Everything is processed locally. This page reports nothing to anyone.
+      </p>
+    </main>
+
+    <script type="module" src="warning.js"></script>
+  </body>
+</html>
