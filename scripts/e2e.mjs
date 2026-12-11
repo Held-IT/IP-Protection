@@ -47,21 +47,30 @@ browser.on('error', (error) => (browserLog += `\nspawn error: ${error.message}`)
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-async function cdpJson(path, method = 'GET') {
-  for (let i = 0; i < 50; i++) {
+/**
+ * Returns the browser's DevTools WebSocket address: from the "DevTools
+ * listening on" line on stderr (Linux) or from the HTTP endpoint (Windows,
+ * where the browser prints nothing). The first start on a CI runner is slow.
+ */
+async function devtoolsUrl(timeoutMs = 45000) {
+  const start = Date.now();
+  while (Date.now() - start < timeoutMs) {
+    const match = browserLog.match(/DevTools listening on (ws:\/\/\S+)/);
+    if (match) return match[1];
     try {
-      return await (await fetch(`http://127.0.0.1:${port}${path}`, { method })).json();
+      const response = await fetch(`http://127.0.0.1:${port}/json/version`);
+      return (await response.json()).webSocketDebuggerUrl;
     } catch {
-      await sleep(200);
+      // not up yet
     }
+    await sleep(250);
   }
   throw new Error(`DevTools endpoint not reachable. Browser output:\n${browserLog.slice(-2000)}`);
 }
 
 /** Minimal CDP session over the browser-level WebSocket. */
 async function connect() {
-  const { webSocketDebuggerUrl } = await cdpJson('/json/version');
-  const ws = new WebSocket(webSocketDebuggerUrl);
+  const ws = new WebSocket(await devtoolsUrl());
   await new Promise((r, j) => ((ws.onopen = r), (ws.onerror = j)));
   let id = 0;
   const pending = new Map();
