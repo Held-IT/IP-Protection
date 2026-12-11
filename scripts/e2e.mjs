@@ -155,8 +155,26 @@ try {
   }
 
   // A popup page gives us a context that may talk to the service worker.
+  /** Polls `expression` in a tab until it returns something truthy. */
+  async function waitForValue(tab, expression, timeout = 15000) {
+    const start = Date.now();
+    let last;
+    while (Date.now() - start < timeout) {
+      try {
+        last = await tab.evaluate(expression);
+        if (last) return last;
+      } catch {
+        // page still loading
+      }
+      await sleep(150);
+    }
+    throw new Error(`timed out waiting for ${expression} (last value: ${JSON.stringify(last)})`);
+  }
+
   const control = await openTab(extUrl('src/popup/popup.html'));
-  await sleep(500);
+  // The first start on a CI runner is slow: wait until the popup has asked the
+  // service worker for its status and rendered it.
+  await waitForValue(control, `document.body.innerText.includes('Protection active') && document.body.innerText`);
   const send = (message) => control.evaluate(`chrome.runtime.sendMessage(${JSON.stringify(message)})`);
 
   await check('popup renders the status', async () => {
@@ -177,9 +195,7 @@ try {
     const params = new URL(url).searchParams;
     assert.equal(params.get('domain'), 'grabify.link');
     assert.equal(params.get('service'), 'Grabify');
-    await sleep(300);
-    const text = await tab.evaluate('document.body.innerText');
-    assert.match(text, /This link has been blocked/);
+    await waitForValue(tab, `document.body.innerText.includes('This link has been blocked')`);
     await cdp.send('Target.closeTarget', { targetId: tab.targetId });
   });
 
@@ -205,8 +221,7 @@ try {
     const tab = await openTab('https://sub.example.org/');
     const url = await tab.waitForUrl((u) => u.includes('warning.html'));
     assert.equal(new URL(url).searchParams.get('custom'), '1');
-    await sleep(300);
-    assert.match(await tab.evaluate('document.getElementById("service").textContent'), /own blocklist/);
+    await waitForValue(tab, `document.getElementById('service')?.textContent.includes('own blocklist')`);
     await cdp.send('Target.closeTarget', { targetId: tab.targetId });
     const removed = await send({ type: 'removeCustomDomain', domain: 'example.org' });
     assert.deepEqual(removed.customBlocklist, []);
@@ -215,7 +230,7 @@ try {
   await check('"Open anyway" lets that tab through, once', async () => {
     const tab = await openTab('https://grabify.link/ONCE');
     await tab.waitForUrl((u) => u.includes('warning.html'));
-    await sleep(300);
+    await waitForValue(tab, `document.getElementById('proceed') && !document.getElementById('proceed').disabled`);
     await tab.evaluate(`document.getElementById('proceed').click()`);
     await tab.evaluate(`document.getElementById('proceed-confirm').click()`);
     // The real site may or may not be reachable from CI; what matters is that
